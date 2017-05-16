@@ -1,1 +1,9 @@
-<a href="www.depinga.com">Depinga</a>
+Al crearte una cuenta en Wassap vas a tener un perfil en el que vas a tener un estado, tu nombre y una fotografía de perfil. En este tutorial te vamos a instruir a alterarlo y poner la fotografía, el nombre y el estado que desees.
+
+Para esto nos dirigimos a la aplicación de Wasap, pulsamos el botón del menú y nos dirigimos a ajustes, ahora pulsamos en perfil y ahí tenemos la pestañita de nuestro perfil. Una vez en tu perfil debes pulsar en los lapiceros que hay abajo a la derecha de la fotografía y del nombre para mudarlo y listo. Ahora si deseas mudar el estado te debes ir a la pantalla de comienzo de <a href="http://web-wasap.com/">wasapweb</a>, pulsar el botón del menú y también irte a estado, ahora vas a ver tu estado actual y los estados predefinidos por Wasap como por servirnos de un ejemplo libre, ocupado, en la escuela, en el cine, etcétera
+
+A propósito, ya antes de continuar, abajo totalmente tienes una sección de comentarios donde puedes dejarnos tus dudas. Asimismo te agradeceríamos que si has efectuado la descarga adecuadamente, nos dejes un mensaje de apoyo para futuros visitantes.
+
+Si bien hay muchos otros contendientes que han intentado hacerle sombra, como por poner un ejemplo Telegram o bien ChatOn, el Whatsapp siempre y en toda circunstancia se ha precisado como líder incontrovertible en su campo y no semeja que vaya a pasar a un segundo plano jamás. Su eficiencia en el momento de expedir mensajes sin costo, su alta disponibilidad a cualquier hora del día, como la comodidad de su interfaz, postula a esta aplicación (que es gratis habitualmente), como un claro ejemplo de de qué manera una simple idea puede calar hasta el fondo de la sociedad.
+
+¿Concibes la vida sin Wasap? Si estás en esta página seguro que no. Nosotros tampoco, y es por este motivo que hemos querido crear esta página a fin de que conozcáis más sobre esta aplicación y podáis descargarla a vuestro móvil, tablet o bien pc.
